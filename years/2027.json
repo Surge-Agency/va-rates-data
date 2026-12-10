@@ -1,0 +1,180 @@
+{
+    "year": 2027,
+    "bottom": {
+        "0": 0,
+        "10": 186.92,
+        "20": 369.5
+    },
+    "noChild": {
+        "30": {
+            "alone": 572.36,
+            "withSpouse": 640.36,
+            "withSpouseAndOneParent": 694.36,
+            "withSpouseAndTwoParent": 748.36,
+            "withOneParent": 626.36,
+            "withTwoParent": 680.36,
+            "adultChild": 109,
+            "spouseAid": 62
+        },
+        "40": {
+            "alone": 824.49,
+            "withSpouse": 915.49,
+            "withSpouseAndOneParent": 988.49,
+            "withSpouseAndTwoParent": 1061.49,
+            "withOneParent": 897.49,
+            "withTwoParent": 970.49,
+            "adultChild": 146,
+            "spouseAid": 83
+        },
+        "50": {
+            "alone": 1173.68,
+            "withSpouse": 1286.68,
+            "withSpouseAndOneParent": 1377.68,
+            "withSpouseAndTwoParent": 1468.68,
+            "withOneParent": 1264.68,
+            "withTwoParent": 1355.68,
+            "adultChild": 182,
+            "spouseAid": 105
+        },
+        "60": {
+            "alone": 1486.68,
+            "withSpouse": 1622.68,
+            "withSpouseAndOneParent": 1731.68,
+            "withSpouseAndTwoParent": 1840.68,
+            "withOneParent": 1595.68,
+            "withTwoParent": 1704.68,
+            "adultChild": 219,
+            "spouseAid": 125
+        },
+        "70": {
+            "alone": 1873.55,
+            "withSpouse": 2032.55,
+            "withSpouseAndOneParent": 2159.55,
+            "withSpouseAndTwoParent": 2286.55,
+            "withOneParent": 2000.55,
+            "withTwoParent": 2127.55,
+            "adultChild": 255,
+            "spouseAid": 146
+        },
+        "80": {
+            "alone": 2177.83,
+            "withSpouse": 2359.83,
+            "withSpouseAndOneParent": 2505.83,
+            "withSpouseAndTwoParent": 2651.83,
+            "withOneParent": 2383.83,
+            "withTwoParent": 2469.83,
+            "adultChild": 292,
+            "spouseAid": 166
+        },
+        "90": {
+            "alone": 2447.34,
+            "withSpouse": 2651.34,
+            "withSpouseAndOneParent": 2815.34,
+            "withSpouseAndTwoParent": 2979.34,
+            "withOneParent": 2611.34,
+            "withTwoParent": 2775.34,
+            "adultChild": 328,
+            "spouseAid": 188
+        },
+        "100": {
+            "alone": 4080.37,
+            "withSpouse": 4307.87,
+            "withSpouseAndOneParent": 4490.45,
+            "withSpouseAndTwoParent": 4673.03,
+            "withOneParent": 4262.95,
+            "withTwoParent": 4445.53,
+            "adultChild": 365.14,
+            "spouseAid": 208.66
+        }
+    },
+    "withChild": {
+        "30": {
+            "alone": 617.36,
+            "withSpouse": 690.36,
+            "withSpouseAndOneParent": 744.36,
+            "withSpouseAndTwoParent": 798.36,
+            "withOneParent": 671.36,
+            "withTwoParent": 725.36,
+            "minorChild": 33,
+            "adultChild": 109,
+            "spouseAid": 62
+        },
+        "40": {
+            "alone": 884.49,
+            "withSpouse": 981.49,
+            "withSpouseAndOneParent": 1054.49,
+            "withSpouseAndTwoParent": 1127.49,
+            "withOneParent": 957.49,
+            "withTwoParent": 1030.49,
+            "minorChild": 45,
+            "adultChild": 146,
+            "spouseAid": 83
+        },
+        "50": {
+            "alone": 1249.68,
+            "withSpouse": 1370.68,
+            "withSpouseAndOneParent": 1461.68,
+            "withSpouseAndTwoParent": 1552.68,
+            "withOneParent": 1340.68,
+            "withTwoParent": 1431.68,
+            "minorChild": 56,
+            "adultChild": 182,
+            "spouseAid": 105
+        },
+        "60": {
+            "alone": 1577.68,
+            "withSpouse": 1722.68,
+            "withSpouseAndOneParent": 1831.68,
+            "withSpouseAndTwoParent": 1940.68,
+            "withOneParent": 1686.68,
+            "withTwoParent": 1795.68,
+            "minorChild": 67,
+            "adultChild": 219,
+            "spouseAid": 125
+        },
+        "70": {
+            "alone": 1979.55,
+            "withSpouse": 2148.55,
+            "withSpouseAndOneParent": 2275.55,
+            "withSpouseAndTwoParent": 2402.55,
+            "withOneParent": 2106.55,
+            "withTwoParent": 2233.55,
+            "minorChild": 79,
+            "adultChild": 255,
+            "spouseAid": 146
+        },
+        "80": {
+            "alone": 2298.83,
+            "withSpouse": 2492.83,
+            "withSpouseAndOneParent": 2638.83,
+            "withSpouseAndTwoParent": 2784.83,
+            "withOneParent": 2444.83,
+            "withTwoParent": 2590.83,
+            "minorChild": 90,
+            "adultChild": 292,
+            "spouseAid": 166
+        },
+        "90": {
+            "alone": 2583.34,
+            "withSpouse": 2801.34,
+            "withSpouseAndOneParent": 2965.34,
+            "withSpouseAndTwoParent": 3129.34,
+            "withOneParent": 2747.34,
+            "withTwoParent": 2911.34,
+            "minorChild": 101,
+            "adultChild": 328,
+            "spouseAid": 188
+        },
+        "100": {
+            "alone": 4232.51,
+            "withSpouse": 4474.47,
+            "withSpouseAndOneParent": 4657.05,
+            "withSpouseAndTwoParent": 4839.63,
+            "withOneParent": 4415.09,
+            "withTwoParent": 4597.67,
+            "minorChild": 113.04,
+            "adultChild": 365.14,
+            "spouseAid": 208.66
+        }
+    }
+}
